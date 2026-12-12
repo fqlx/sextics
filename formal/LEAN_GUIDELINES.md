@@ -2,7 +2,7 @@
 
 This guide collects practical lessons from large Lean 4 formalizations on this repository. It complements [`CONTRIBUTING.md`](../CONTRIBUTING.md) and [`formal/README.md`](README.md) with concrete practices for shared-library reuse, mathematical module organization, `.olean` hygiene, computational reflection, and CI budget management.
 
-All solve PRs are checked against the limits in `.github/solve-policy.json` (currently up to **996 files** and a **5.5-hour / 19,800 s** combined serial compile + `leanchecker` replay budget; memory limits are configured generously so module layout does not need to be contorted around RAM ceilings).
+All solve PRs are checked against the limits in `.github/solve-policy.json` (currently up to **2,000 files** and a **5.5-hour / 19,800 s** combined serial compile + `leanchecker` replay budget; memory limits are configured generously so module layout does not need to be contorted around RAM ceilings).
 
 ## 1. Shared-Library First (`/formal` Reuse and Improvement)
 
